@@ -1,0 +1,12 @@
+{
+  "appId": "com.stellarica.companion",
+  "appName": "Companion",
+  "webDir": "../web/app",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  },
+  "android": {
+    "adjustMarginsForEdgeToEdge": "auto"
+  }
+}

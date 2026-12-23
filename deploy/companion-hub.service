@@ -1,0 +1,12 @@
+# Copy to ~/.config/systemd/user/, adjust the path, then: systemctl --user enable --now companion-hub
+[Unit]
+Description=Copilot Companion server
+After=network-online.target
+
+[Service]
+ExecStart=/usr/bin/python3 %h/Git/stellarica/copilot-companion/companion.py serve --host 127.0.0.1
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

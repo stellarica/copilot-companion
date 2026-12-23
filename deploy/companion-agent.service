@@ -1,0 +1,12 @@
+# Run "companion.py agent --server ..." once by hand first: it asks for the token and saves it.
+[Unit]
+Description=Copilot Companion transcription agent
+After=network-online.target
+
+[Service]
+ExecStart=/usr/bin/python3 %h/Git/stellarica/copilot-companion/companion.py agent
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=default.target
